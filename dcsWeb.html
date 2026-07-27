@@ -1,0 +1,2634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Dino Creative - Premium Printing & Photography in Gostivar</title>
+    
+    <!-- Working Font Awesome Free CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <style>
+        /* --- LUXURY STUDIO DESIGN SYSTEM --- */
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            /* Modernized Blue Palette */
+            --primary: #0070f3;
+            --primary-hover: #0051cb;
+            --primary-glow: rgba(0, 112, 243, 0.15);
+            --primary-light: #e0f2fe;
+
+            /* Light Blue Accent Details */
+            --accent-light-blue: #38bdf8;
+            --accent-glow: rgba(56, 189, 248, 0.25);
+
+            /* Dark Mode Luxury System */
+            --bg-dark: #050505;        /* Ultra dark canvas */
+            --bg-subtle: #0a0a0a;      /* Subtle section contrast */
+            --bg-card: #0d0d0d;        /* Deep card background */
+            --bg-glass: rgba(18, 18, 18, 0.65);
+
+            /* Borders & Lines */
+            --border-subtle: rgba(255, 255, 255, 0.07);
+            --border-active: rgba(56, 189, 248, 0.3); /* Subtle Light Blue Border */
+            --border-accent: rgba(0, 112, 243, 0.3);
+
+            /* Typography Colors */
+            --white: #ffffff;
+            --text-light: #f3f4f6;
+            --text-muted: #888888;
+            --text-dim: #555555;
+
+            /* Shadows & Transitions */
+            --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border-subtle);
+            --shadow-hover: 0 12px 30px -4px rgba(0, 0, 0, 0.8), 0 0 15px var(--accent-glow), 0 0 0 1px var(--border-active);
+            --shadow-glow: 0 0 40px -10px rgba(0, 112, 243, 0.3);
+            
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-slow: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+
+            /* Typography Fonts */
+            --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+            /* Slider Variables */
+            --transition-speed: 0.8s;
+            --kb-duration: 10s;
+            --autoplay-speed: 5000;
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-light);
+            background-color: var(--bg-dark);
+            line-height: 1.6;
+            letter-spacing: -0.011em;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.03) 0%, transparent 50%);
+            background-repeat: no-repeat;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* --- LUXURY BUTTONS & DYNAMIC HOVER --- */
+        .btn {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 30px;
+            background-color: var(--white);
+            color: var(--bg-dark);
+            border: 1px solid var(--white);
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: -0.01em;
+            transition: var(--transition);
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            text-transform: none;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn i {
+            font-size: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .btn:hover i {
+            transform: translateY(-2px);
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 2;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-light-blue);
+            border-color: var(--accent-light-blue);
+            color: var(--bg-dark);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px var(--accent-glow);
+        }
+
+        .btn.btn-outline {
+            background-color: rgba(255, 255, 255, 0.03);
+            color: var(--white);
+            border: 1px solid var(--border-subtle);
+            box-shadow: none;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn.btn-outline:hover {
+            background-color: rgba(56, 189, 248, 0.12);
+            border-color: var(--accent-light-blue);
+            color: var(--accent-light-blue);
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.2);
+        }
+
+        /* --- REDESIGNED MINIMAL LANGUAGE SWITCHER --- */
+        .lang-switcher-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .minimal-lang-switcher {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-heading);
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            user-select: none;
+            line-height: 1;
+        }
+
+        .lang-option {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-family: inherit;
+            font-size: 0.82rem;
+            font-weight: 500;
+            padding: 2px 4px;
+            cursor: pointer;
+            opacity: 0.5;
+            transition: var(--transition);
+            outline: none;
+        }
+
+        .lang-option:hover {
+            opacity: 0.85;
+            color: var(--white);
+        }
+
+        .lang-option.active {
+            opacity: 1;
+            font-weight: 700;
+            color: var(--accent-light-blue);
+            border-bottom: 2px solid var(--accent-light-blue);
+        }
+
+        .lang-divider {
+            color: var(--text-dim);
+            font-size: 0.75rem;
+            opacity: 0.4;
+        }
+
+        /* --- SECTION HEADERS --- */
+        .section-header {
+            text-align: center;
+            margin-bottom: 72px;
+        }
+
+        .section-header h2 {
+            font-size: 2.75rem;
+            line-height: 1.2;
+            color: var(--white);
+            letter-spacing: -0.035em;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0;
+        }
+
+        .section-header h2 span {
+            color: var(--accent-light-blue);
+            font-weight: 400;
+            position: relative;
+            display: inline-block;
+        }
+
+        /* --- ANIMATIONS & REVEALS --- */
+        [data-reveal] {
+            opacity: 0;
+            transform: translateY(30px) scale(0.98);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        [data-reveal].active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes heroTextUp {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes floatAnim {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+
+        /* --- 1. HEADER & NAVIGATION WITH NAVBAR LOGO --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 16px 0;
+            background-color: rgba(5, 5, 5, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-subtle);
+            animation: fadeInDown 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 12px 0;
+            background-color: rgba(5, 5, 5, 0.94);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo-nav {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .nav-logo-img {
+            height: 38px;
+            width: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.2));
+        }
+
+        .brand-logo-nav:hover .nav-logo-img {
+            transform: scale(1.04);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            text-transform: none;
+            letter-spacing: -0.01em;
+            color: var(--text-muted);
+            font-weight: 500;
+            position: relative;
+            padding: 4px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: var(--accent-light-blue);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+            box-shadow: 0 0 8px var(--accent-light-blue);
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            color: var(--white);
+            font-size: 1.35rem;
+            transition: var(--transition);
+        }
+
+        .menu-toggle:hover {
+            color: var(--accent-light-blue);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 85vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at 50% 30%, rgba(56, 189, 248, 0.15) 0%, rgba(5, 5, 5, 0) 70%),
+                        linear-gradient(rgba(5, 5, 5, 0.75), rgba(5, 5, 5, 0.98)),
+                        url('https://images.unsplash.com/photo-1562619425-c307bb83bc42?q=80&w=1974&auto=format&fit=crop') center/cover;
+            padding-top: 100px;
+            padding-bottom: 70px;
+            position: relative;
+            border-bottom: 1px solid var(--border-subtle);
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 120px;
+            background: linear-gradient(to top, var(--bg-subtle), transparent);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            animation: heroTextUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            line-height: 1.08;
+            margin-bottom: 24px;
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero h1 .highlight-printed {
+            color: #FFFFFF;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        .hero h1 span {
+            color: #00AFEF;
+            background: none;
+            -webkit-text-fill-color: initial;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+
+        .hero h1:hover .highlight-printed,
+        .hero h1:hover span {
+            transform: scale(1.02);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 44px;
+            font-weight: 400;
+            line-height: 1.55;
+            animation: heroTextUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            animation: heroTextUp 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Scroll Down Indicator */
+        .hero-scroll-indicator {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+            z-index: 5;
+            text-decoration: none;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .hero-scroll-indicator span {
+            display: block;
+            font-size: 1.2rem;
+            line-height: 0.6;
+            color: var(--accent-light-blue);
+            opacity: 0.8;
+            animation: scrollChevronAnim 2.2s ease-in-out infinite;
+        }
+
+        .hero-scroll-indicator span:nth-child(2) {
+            animation-delay: 0.25s;
+        }
+
+        @keyframes scrollChevronAnim {
+            0% { opacity: 0; transform: translateY(-6px); }
+            50% { opacity: 1; transform: translateY(2px); }
+            100% { opacity: 0; transform: translateY(8px); }
+        }
+
+        /* --- ANIMATED STUDIO SHOWCASE SECTION --- */
+        .studio-view-section {
+            padding: 130px 0;
+            background-color: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .studio-view-section::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70%;
+            height: 60%;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, rgba(0, 112, 243, 0.05) 50%, rgba(0,0,0,0) 70%);
+            z-index: 0;
+            pointer-events: none;
+            animation: studioGlowPulse 8s infinite alternate ease-in-out;
+        }
+
+        @keyframes studioGlowPulse {
+            0% { opacity: 0.4; transform: translate(-50%, -50%) scale(0.85); }
+            100% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); }
+        }
+
+        .studio-video-wrapper {
+            position: relative;
+            max-width: 1020px;
+            margin: 0 auto;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid var(--border-active);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(56, 189, 248, 0.15);
+            background: var(--bg-card);
+            z-index: 1;
+            aspect-ratio: 16 / 9;
+            transition: var(--transition-slow);
+        }
+
+        .studio-video-wrapper:hover {
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9), 0 0 45px rgba(56, 189, 248, 0.3);
+            border-color: rgba(56, 189, 248, 0.6);
+            transform: translateY(-4px);
+        }
+
+        .studio-slider {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .studio-slide-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+            animation: cinematicVideoPan 14s infinite alternate ease-in-out;
+            filter: brightness(0.9) contrast(1.05);
+        }
+
+        .studio-slide-img.active {
+            opacity: 1;
+        }
+
+        .studio-video-wrapper:hover .studio-slide-img {
+            filter: brightness(1) contrast(1.08);
+        }
+
+        @keyframes cinematicVideoPan {
+            0% { transform: scale(1) translate(0, 0); }
+            50% { transform: scale(1.08) translate(-1%, -1%); }
+            100% { transform: scale(1.04) translate(1%, 0.5%); }
+        }
+
+        .video-overlay-effects {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(5,5,5,0.1) 0%, rgba(5,5,5,0.75) 100%),
+                        linear-gradient(180deg, rgba(0,0,0,0.3) 0%, transparent 20%, transparent 80%, rgba(5,5,5,0.85) 100%);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .video-overlay-effects::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+            background-size: 100% 4px;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+
+        .studio-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(5, 5, 5, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid var(--border-subtle);
+            font-size: 0.75rem;
+            color: var(--white);
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            animation: floatAnim 4s ease-in-out infinite;
+        }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #10b981;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #10b981;
+            animation: pulseDot 1.8s infinite;
+        }
+
+        @keyframes pulseDot {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            50% { transform: scale(1.3); opacity: 1; box-shadow: 0 0 15px #10b981; }
+            100% { transform: scale(0.95); opacity: 0.7; }
+        }
+
+        /* --- INFINITE TICKER MARQUEE SECTION --- */
+        .ticker-section {
+            width: 100%;
+            overflow: hidden;
+            user-select: none;
+            background-color: var(--bg-dark);
+            padding: 1.6rem 0;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            will-change: transform;
+            animation: marquee 25s linear infinite;
+        }
+
+        .ticker-content {
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+        }
+
+        .ticker-content span {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .ticker-content .bullet {
+            margin: 0 2.5rem;
+            color: var(--accent-light-blue);
+            opacity: 0.7;
+            font-weight: 400;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* --- 2. WHAT WE OFFER --- */
+        .what-we-offer {
+            padding: 130px 0;
+            background-color: var(--bg-dark);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 24px;
+            margin-bottom: 70px;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            transition: var(--transition-slow);
+            box-shadow: var(--shadow-card);
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px) scale(1.01);
+            border-color: var(--accent-light-blue);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .service-img {
+            height: 220px;
+            background-color: #0d0d0d;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.85;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease, filter 0.5s ease;
+            filter: saturate(0.9);
+        }
+
+        .service-card:hover .service-img img {
+            transform: scale(1.08);
+            opacity: 1;
+            filter: saturate(1.1);
+        }
+
+        .service-info {
+            padding: 28px;
+        }
+
+        .service-info h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: var(--white);
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card:hover .service-info h3 {
+            color: var(--accent-light-blue);
+        }
+
+        .service-info p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+
+        /* EDITORIAL PHOTOGRAPHY SHOWCASE */
+        .photo-video-showcase {
+            margin-top: 90px;
+            padding: 64px 44px;
+            background: linear-gradient(180deg, rgba(13, 13, 13, 0.8) 0%, rgba(5, 5, 5, 0.95) 100%);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-card);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-video-showcase::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .photo-video-header {
+            max-width: 800px;
+            margin-bottom: 48px;
+        }
+
+        .photo-video-header h3 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+            letter-spacing: -0.03em;
+        }
+
+        .photo-video-header h3 span {
+            color: var(--accent-light-blue);
+        }
+
+        .photo-video-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.65;
+            margin-bottom: 24px;
+        }
+
+        .photo-events-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .photo-tag {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-light);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .photo-tag:hover {
+            border-color: var(--accent-light-blue);
+            color: var(--accent-light-blue);
+            background: rgba(56, 189, 248, 0.08);
+        }
+
+        .editorial-gallery {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-auto-rows: 240px;
+            gap: 20px;
+            margin-bottom: 48px;
+        }
+
+        .editorial-item {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            cursor: pointer;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .editorial-item[data-photo-reveal] {
+            opacity: 0;
+            clip-path: inset(10% 0 10% 0);
+            transform: scale(1.06) translateY(20px);
+            transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), 
+                        clip-path 1s cubic-bezier(0.16, 1, 0.3, 1), 
+                        transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform, clip-path;
+        }
+
+        .editorial-item[data-photo-reveal].active {
+            opacity: 1;
+            clip-path: inset(0 0 0 0);
+            transform: scale(1) translateY(0);
+        }
+
+        .editorial-item.item-tall { grid-column: span 4; grid-row: span 2; }
+        .editorial-item.item-small-1 { grid-column: span 4; grid-row: span 1; }
+        .editorial-item.item-small-2 { grid-column: span 4; grid-row: span 1; }
+        .editorial-item.item-wide { grid-column: span 8; grid-row: span 1; }
+        .editorial-item.item-medium-1 { grid-column: span 4; grid-row: span 1; }
+        .editorial-item.item-medium-2 { grid-column: span 4; grid-row: span 1; }
+        .editorial-item.item-medium-3 { grid-column: span 4; grid-row: span 1; }
+
+        .editorial-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            filter: brightness(0.9) contrast(1.03);
+            will-change: transform;
+        }
+
+        .editorial-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 40%, rgba(5, 5, 5, 0.85) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 24px;
+            z-index: 2;
+        }
+
+        .editorial-category {
+            font-family: var(--font-heading);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            color: var(--accent-light-blue);
+            text-transform: uppercase;
+            transform: translateY(10px);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .editorial-item:hover .editorial-img {
+            transform: scale(1.08);
+            filter: brightness(1) contrast(1.08);
+        }
+
+        .editorial-item:hover .editorial-overlay { opacity: 1; }
+        .editorial-item:hover .editorial-category { transform: translateY(0); }
+
+        .photo-tech-note {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 24px 30px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .photo-tech-icon {
+            font-size: 1.5rem;
+            color: var(--accent-light-blue);
+            background: rgba(56, 189, 248, 0.1);
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+
+        .photo-tech-text strong {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--white);
+            margin-bottom: 2px;
+            font-weight: 600;
+        }
+
+        .photo-tech-text p {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* --- 3. OUR WORK (BACKGROUND & SLIDER) --- */
+        .our-work {
+            position: relative;
+            padding: 130px 0;
+            background-image: url("https://t4.ftcdn.net/jpg/07/51/96/11/360_F_751961137_cO7i1u5j2qyGzlJp7tTEGKDrt8BHv5iF.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-top: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .our-work::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(5, 5, 5, 0.75) 0%, rgba(5, 5, 5, 0.6) 50%, rgba(5, 5, 5, 0.8) 100%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .our-work .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .work-slider-container {
+            position: relative;
+            width: 100%;
+            height: 580px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+            border: 1px solid var(--border-subtle);
+            background-color: var(--bg-card);
+            transition: border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .work-slider-container:hover {
+            border-color: var(--border-active);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 20px rgba(56, 189, 248, 0.15);
+        }
+
+        .slider-viewport {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--transition-speed) ease, visibility var(--transition-speed) ease;
+            overflow: hidden;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+            z-index: 1;
+        }
+
+        .slide-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1);
+            transition: opacity 0.5s ease;
+        }
+
+        .slide.active .slide-img {
+            animation: kenBurnsZoom var(--kb-duration) ease-out forwards;
+        }
+
+        @keyframes kenBurnsZoom {
+            0% { transform: scale(1.0); }
+            100% { transform: scale(1.08); }
+        }
+
+        .slide-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 44px;
+            background: linear-gradient(180deg, rgba(5, 5, 5, 0) 0%, rgba(5, 5, 5, 0.95) 100%);
+            z-index: 2;
+            transform: translateY(10px);
+            opacity: 0;
+            transition: transform 0.6s ease 0.2s, opacity 0.6s ease 0.2s;
+        }
+
+        .slide.active .slide-caption {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .slide-caption h3 {
+            font-size: 1.6rem;
+            color: var(--white);
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .slide-caption p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            background: rgba(18, 18, 18, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-subtle);
+            color: var(--white);
+            font-size: 16px;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            outline: none;
+            user-select: none;
+        }
+
+        .slider-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: var(--accent-light-blue);
+            color: var(--accent-light-blue);
+            box-shadow: 0 0 20px var(--accent-glow);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .slider-btn.prev { left: 24px; }
+        .slider-btn.next { right: 24px; }
+
+        .slider-pagination {
+            position: absolute;
+            bottom: 34px;
+            right: 44px;
+            z-index: 10;
+            display: flex;
+            gap: 10px;
+        }
+
+        .dot {
+            width: 9px;
+            height: 9px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+
+        .dot.active {
+            background: var(--accent-light-blue);
+            box-shadow: 0 0 10px var(--accent-light-blue);
+            transform: scale(1.4);
+        }
+
+        /* --- WHY DINO CREATIVE (UPDATED WITH EXACT IMAGES & ANIMATIONS) --- */
+        .why-dino-creative {
+            padding: 140px 0;
+            background-color: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .why-dino-creative::before {
+            content: '';
+            position: absolute;
+            top: 20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .why-dino-header {
+            text-align: center;
+            margin-bottom: 90px;
+        }
+
+        .why-dino-badge {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            color: var(--accent-light-blue);
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .why-dino-header h2 {
+            font-size: 2.75rem;
+            line-height: 1.2;
+            color: var(--white);
+            font-weight: 700;
+            letter-spacing: -0.035em;
+            margin-bottom: 16px;
+        }
+
+        .why-dino-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Alternating Editorial Rows */
+        .editorial-feature-row {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-bottom: 120px;
+        }
+
+        .editorial-feature-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .editorial-feature-row.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .editorial-media {
+            flex: 1;
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            background-color: var(--bg-card);
+        }
+
+        .editorial-img-container {
+            position: relative;
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+        }
+
+        .editorial-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1.07);
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+            filter: brightness(0.92) contrast(1.04);
+            will-change: transform;
+        }
+
+        .editorial-media:hover img {
+            transform: scale(1.03);
+            filter: brightness(1) contrast(1.08);
+        }
+
+        .editorial-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .editorial-num {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-light-blue);
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+            opacity: 0.8;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .editorial-num::after {
+            content: '';
+            display: inline-block;
+            width: 30px;
+            height: 1px;
+            background: rgba(56, 189, 248, 0.4);
+        }
+
+        .editorial-content h3 {
+            font-size: 2.2rem;
+            color: var(--white);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            margin-bottom: 18px;
+            line-height: 1.2;
+        }
+
+        .editorial-content p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .editorial-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-light-blue);
+            background: rgba(56, 189, 248, 0.06);
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: 1px dashed rgba(56, 189, 248, 0.3);
+            width: fit-content;
+        }
+
+        /* Premium Mask Reveal Animations */
+        .editorial-media[data-cinematic-reveal] {
+            opacity: 0;
+            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), clip-path 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, clip-path;
+        }
+
+        .editorial-media[data-cinematic-reveal="left"] { clip-path: inset(0 100% 0 0); }
+        .editorial-media[data-cinematic-reveal="right"] { clip-path: inset(0 0 0 100%); }
+
+        .editorial-media[data-cinematic-reveal].active {
+            opacity: 1;
+            clip-path: inset(0 0 0 0);
+        }
+
+        .editorial-content [data-stagger-item] {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .editorial-content.active [data-stagger-item]:nth-child(1) { transition-delay: 0.15s; opacity: 1; transform: translateY(0); }
+        .editorial-content.active [data-stagger-item]:nth-child(2) { transition-delay: 0.30s; opacity: 1; transform: translateY(0); }
+        .editorial-content.active [data-stagger-item]:nth-child(3) { transition-delay: 0.45s; opacity: 1; transform: translateY(0); }
+        .editorial-content.active [data-stagger-item]:nth-child(4) { transition-delay: 0.60s; opacity: 1; transform: translateY(0); }
+
+        /* --- 4. ONLINE ORDER SECTION --- */
+        .online-order {
+            padding: 130px 0;
+            background-color: var(--bg-dark);
+        }
+
+        .order-form-container {
+            max-width: 760px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border-radius: var(--border-radius);
+            padding: 56px;
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-card);
+            transition: var(--transition-slow);
+        }
+
+        .order-form-container:hover {
+            border-color: var(--border-active);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6), 0 0 20px rgba(56, 189, 248, 0.1);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .form-group.full-width { grid-column: span 2; }
+
+        .form-group label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            transition: color 0.3s ease;
+        }
+
+        .form-group:focus-within label { color: var(--accent-light-blue); }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 18px;
+            background-color: var(--bg-dark);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            color: var(--white);
+            font-family: var(--font-main);
+            font-size: 0.92rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-control::placeholder { color: var(--text-dim); }
+
+        .form-control:focus {
+            border-color: var(--accent-light-blue);
+            box-shadow: 0 0 15px var(--accent-glow);
+            transform: translateY(-1px);
+        }
+
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%20%2338bdf8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 18px center;
+        }
+
+        textarea.form-control { resize: vertical; min-height: 120px; }
+
+        .file-upload-wrapper {
+            position: relative;
+            background-color: var(--bg-dark);
+            border: 1px dashed rgba(56, 189, 248, 0.4);
+            border-radius: 8px;
+            padding: 36px 24px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .file-upload-wrapper:hover {
+            border-color: var(--accent-light-blue);
+            background-color: rgba(56, 189, 248, 0.04);
+            transform: scale(1.01);
+        }
+
+        .file-upload-wrapper input[type="file"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .file-label-text {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            transition: color 0.3s ease;
+        }
+
+        .file-upload-wrapper:hover .file-label-text { color: var(--text-light); }
+        .file-label-text span {
+            color: var(--accent-light-blue);
+            font-weight: 500;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* --- 5. CONTACT & MAP SECTION --- */
+        .contact {
+            position: relative;
+            padding: 130px 0;
+            background-color: #F3F5F7;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .contact .container { position: relative; z-index: 3; }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: stretch;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: #ffffff;
+            padding: 48px;
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        .contact-details h2 {
+            font-size: 2.5rem;
+            margin-bottom: 18px;
+            color: #111827;
+            letter-spacing: -0.03em;
+        }
+
+        .contact-details p { color: #4b5563; margin-bottom: 36px; font-size: 1rem; }
+
+        .info-list li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 28px;
+            font-size: 1rem;
+            color: #111827;
+            transition: transform 0.3s ease;
+        }
+
+        .info-list li:hover { transform: translateX(6px); }
+
+        .info-icon {
+            font-size: 1.25rem;
+            color: #00AFEF;
+            margin-right: 18px;
+            width: 26px;
+            text-align: left;
+            margin-top: 2px;
+            transition: transform 0.3s ease;
+        }
+
+        .info-list li:hover .info-icon { transform: scale(1.2); }
+
+        .contact-action-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
+
+        .contact-action-btns .btn {
+            background-color: #111827;
+            color: #ffffff;
+            border-color: #111827;
+        }
+
+        .contact-action-btns .btn:hover {
+            background-color: #00AFEF;
+            border-color: #00AFEF;
+            color: #ffffff;
+        }
+
+        .contact-action-btns .btn.btn-outline {
+            background-color: transparent;
+            color: #111827;
+            border-color: rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-action-btns .btn.btn-outline:hover {
+            background-color: rgba(0, 175, 239, 0.1);
+            border-color: #00AFEF;
+            color: #00AFEF;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            min-height: 420px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            transition: var(--transition-slow);
+        }
+
+        .map-container:hover {
+            border-color: #00AFEF;
+            box-shadow: 0 12px 35px rgba(0, 175, 239, 0.2);
+            transform: translateY(-4px);
+        }
+
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            transition: filter 0.5s ease;
+        }
+
+        /* --- EXPANDED LUXURY FOOTER --- */
+        footer {
+            padding: 85px 0 35px;
+            background-color: var(--bg-dark);
+            border-top: 1px solid var(--border-subtle);
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .footer-logo {
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.2));
+            transition: transform 0.3s ease;
+        }
+
+        .footer-logo:hover {
+            transform: scale(1.03);
+        }
+
+        .footer-brand p {
+            color: var(--text-muted);
+            max-width: 360px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .footer-col h4 {
+            font-size: 1.05rem;
+            color: var(--white);
+            font-weight: 600;
+            margin-bottom: 22px;
+            letter-spacing: -0.01em;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            transition: var(--transition);
+            display: inline-block;
+            width: fit-content;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-light-blue);
+            transform: translateX(3px);
+        }
+
+        .footer-bottom {
+            padding-top: 30px;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: var(--text-dim);
+        }
+
+        .footer-bottom p {
+            margin: 0;
+        }
+
+        /* Footer Reveal Animation */
+        footer [data-footer-item] {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        footer.active [data-footer-item]:nth-child(1) { transition-delay: 0.1s; opacity: 1; transform: translateY(0); }
+        footer.active [data-footer-item]:nth-child(2) { transition-delay: 0.25s; opacity: 1; transform: translateY(0); }
+
+        /* Fullscreen Lightbox */
+        .photo-lightbox {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(5, 5, 5, 0.96);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .photo-lightbox.active { opacity: 1; pointer-events: auto; }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90vw;
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .lightbox-caption {
+            margin-top: 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            color: var(--accent-light-blue);
+            text-transform: uppercase;
+        }
+
+        .lightbox-btn {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            color: var(--white);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.1rem;
+            z-index: 2010;
+        }
+
+        .lightbox-btn:hover {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: var(--accent-light-blue);
+            color: var(--accent-light-blue);
+            transform: scale(1.1);
+        }
+
+        .lightbox-close { top: 28px; right: 28px; }
+        .lightbox-prev { left: 28px; top: 50%; transform: translateY(-50%); }
+        .lightbox-next { right: 28px; top: 50%; transform: translateY(-50%); }
+
+        .lightbox-counter {
+            position: absolute;
+            top: 32px;
+            left: 32px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+
+        /* --- RESPONSIVE STYLES & MOBILE NAVBAR POLISH --- */
+        @media (max-width: 1200px) {
+            .hero h1 { font-size: 3.8rem; }
+            .section-header h2, .why-dino-header h2 { font-size: 2.4rem; }
+        }
+
+        @media (max-width: 1024px) {
+            .ticker-section { padding: 1.35rem 0; }
+            .ticker-content span { font-size: 1.5rem; }
+            .ticker-content .bullet { margin: 0 1.85rem; }
+            .editorial-gallery {
+                grid-template-columns: repeat(2, 1fr);
+                grid-auto-rows: 260px;
+            }
+            .editorial-item.item-tall,
+            .editorial-item.item-small-1,
+            .editorial-item.item-small-2,
+            .editorial-item.item-wide,
+            .editorial-item.item-medium-1,
+            .editorial-item.item-medium-2,
+            .editorial-item.item-medium-3 {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+            .editorial-item.item-tall { grid-row: span 2; }
+            .editorial-feature-row { gap: 40px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 992px) {
+            .hero { height: auto; min-height: 560px; padding-top: 130px; padding-bottom: 90px; }
+            .hero h1 { font-size: 3.2rem; }
+            .work-slider-container { height: 460px; }
+            .contact-content { grid-template-columns: 1fr; gap: 40px; }
+            .map-container { height: 380px; min-height: auto; }
+            .photo-video-showcase { padding: 40px 24px; }
+            .editorial-feature-row, .editorial-feature-row.reverse {
+                flex-direction: column;
+                gap: 28px;
+                margin-bottom: 70px;
+            }
+            .editorial-img-container { height: 320px; }
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 12px 0; }
+            .nav-logo-img { height: 32px; }
+
+            .section-header { margin-bottom: 48px; }
+            .section-header h2, .why-dino-header h2 { font-size: 2rem; }
+            .hero h1 { font-size: 2.35rem; }
+            .hero p { font-size: 1rem; margin-bottom: 32px; }
+            .work-slider-container { height: 340px; }
+            .slide-caption { padding: 24px; }
+            .slide-caption h3 { font-size: 1.25rem; }
+            .slider-pagination { right: 20px; bottom: 20px; }
+            .slider-btn { width: 40px; height: 40px; font-size: 14px; }
+
+            .form-grid { grid-template-columns: 1fr; }
+            .form-group.full-width { grid-column: span 1; }
+            .order-form-container { padding: 32px 24px; }
+
+            .contact-details { padding: 32px 24px; }
+            .contact-details h2 { font-size: 2rem; }
+
+            .nav-right { gap: 14px; }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: rgba(5, 5, 5, 0.96);
+                backdrop-filter: blur(18px);
+                flex-direction: column;
+                padding: 24px 0;
+                border-bottom: 1px solid var(--border-subtle);
+                gap: 18px;
+                animation: fadeInDown 0.3s ease;
+            }
+
+            .nav-links.mobile-open { display: flex; }
+            .nav-links li { width: 100%; text-align: center; }
+            .menu-toggle { display: block; }
+
+            .editorial-gallery {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 280px;
+            }
+            .editorial-item.item-tall { grid-row: span 1; }
+            .photo-tech-note { flex-direction: column; text-align: center; }
+            .lightbox-btn { width: 40px; height: 40px; }
+            .lightbox-prev { left: 10px; }
+            .lightbox-next { right: 10px; }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+
+            /* Mobile parallax reduction */
+            .editorial-img-container img {
+                transition: transform 0.6s ease;
+            }
+        }
+
+        @media (max-width: 430px) {
+            .container { width: 92%; padding: 0 16px; }
+            .nav-logo-img { height: 28px; }
+            .minimal-lang-switcher { font-size: 0.78rem; gap: 4px; }
+            .hero-btns { flex-direction: column; width: 100%; max-width: 280px; }
+            .btn { width: 100%; }
+            .ticker-section { padding: 1.1rem 0; }
+            .ticker-content span { font-size: 1.25rem; }
+            .ticker-content .bullet { margin: 0 1.25rem; }
+            .contact-action-btns { flex-direction: column; }
+            .hero-scroll-indicator { bottom: 12px; }
+            .editorial-img-container { height: 260px; }
+            .editorial-content h3 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER & NAVIGATION (CORRECTED BRAND LOGO PLACEMENT) -->
+    <header id="mainHeader">
+        <nav>
+            <div class="container">
+                <a href="#" class="brand-logo-nav" aria-label="Studio Dino Creative Home">
+                    <img src="logo.png" alt="Studio Dino Creative" class="nav-logo-img">
+                </a>
+                
+                <div class="nav-right">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="#studio-view" data-en="Studio View" data-sq="Pamja e Studios">Studio View</a></li>
+                        <li><a href="#offer" data-en="What We Offer" data-sq="Çfarë Ofrojmë">What We Offer</a></li>
+                        <li><a href="#work" data-en="Our Work" data-sq="Puna Jonë">Our Work</a></li>
+                        <li><a href="#why-dino" data-en="Why Dino Creative" data-sq="Pse Dino Creative">Why Dino Creative</a></li>
+                        <li><a href="#order" data-en="Online Order" data-sq="Porosit Online">Online Order</a></li>
+                        <li><a href="#contact" data-en="Get In Touch" data-sq="Na Kontaktoni">Get In Touch</a></li>
+                    </ul>
+
+                    <!-- Minimal Compact Language Switcher -->
+                    <div class="lang-switcher-container">
+                        <div class="minimal-lang-switcher">
+                            <button id="btnLangEN" class="lang-option active" aria-label="Switch to English">EN</button>
+                            <span class="lang-divider">/</span>
+                            <button id="btnLangAL" class="lang-option" aria-label="Kaloni në Shqip">AL</button>
+                        </div>
+                    </div>
+
+                    <div class="menu-toggle" id="mobileMenu">☰</div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (DUPLICATE LOGO REMOVED) -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-en="&lt;span class='highlight-printed'&gt;Printed&lt;/span&gt; to &lt;span&gt;Perfection.&lt;/span&gt;" data-sq="&lt;span class='highlight-printed'&gt;Shtypur&lt;/span&gt; në &lt;span&gt;Përsosmëri.&lt;/span&gt;"><span class="highlight-printed">Printed</span> to <span>Perfection.</span></h1>
+                <p data-en="Your premier destination for high-quality printing in Gostivar, Vrapčište, and Gradec." data-sq="Destinacioni juaj kryesor për shtypje me cilësi të lartë në Gostivar, Vrapçisht dhe Gradec.">Your premier destination for high-quality printing in Gostivar, Vrapčište, and Gradec.</p>
+                <div class="hero-btns">
+                    <a href="#order" class="btn" data-en="Place Online Order" data-sq="Bëj Porosi Online">Place Online Order</a>
+                    <a href="#work" class="btn btn-outline" data-en="See Portfolio" data-sq="Shiko Portofolin">See Portfolio</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="#studio-view" class="hero-scroll-indicator" aria-label="Scroll Down">
+            <span>⌄</span>
+            <span>⌄</span>
+        </a>
+    </section>
+
+    <!-- ANIMATED STUDIO SHOWCASE SECTION -->
+    <section class="studio-view-section" id="studio-view">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <h2 data-en="Explore Our &lt;span&gt;Studio&lt;/span&gt;" data-sq="Eksploroni &lt;span&gt;Studion Tonë&lt;/span&gt;">Explore Our <span>Studio</span></h2>
+            </div>
+            
+            <div class="studio-video-wrapper" id="studioSliderWrapper" data-reveal>
+                <div class="studio-badge">
+                    <span class="live-dot"></span>
+                    <span data-en="Studio Tour" data-sq="Turi i Studios">Studio Tour</span>
+                </div>
+
+                <div class="studio-slider">
+                    <img class="studio-slide-img active" src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-Jolrl4X4t7jmC-kAGUx1oDQzmMW2NcAuKq4N07MM-yZ_G3pluPS5-k3cy2EYxVN6cbBuMniX-LCscYh3wwlYSW04QcshjaiMhbdqfGk845WjZ5TZ_DLC-gEIF9fdoTFwNiw=s1360-w1360-h1020-rw" alt="Dino Creative Studio Image 1">
+                    <img class="studio-slide-img" src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAbLLfhnb8F_1n-MqcNuq4Q3Qh1j-w31Yxxh9oUDQeFZAqm1or19xcdWKVN-U5XYYpicSa_6PzE4Cq0fH2I1_P6LORul5O3MrqDubKQzNPyfocWxrOUKh88ufMAYXmitBAu1F0qw=s1360-w1360-h1020-rw" alt="Dino Creative Studio Image 2">
+                </div>
+
+                <div class="video-overlay-effects"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TICKER MARQUEE SECTION -->
+    <div class="ticker-section" aria-label="Services List Ticker">
+        <div class="ticker-track">
+            <div class="ticker-content" 
+                 data-en="<span>PRINT</span><span class='bullet'>•</span><span>PHOTOS</span><span class='bullet'>•</span><span>RECORDINGS</span><span class='bullet'>•</span><span>POSTERS</span><span class='bullet'>•</span><span>PRINTING</span><span class='bullet'>•</span><span>PRINT</span><span class='bullet'>•</span><span>PHOTOS</span><span class='bullet'>•</span><span>RECORDINGS</span><span class='bullet'>•</span><span>POSTERS</span><span class='bullet'>•</span><span>PRINTING</span><span class='bullet'>•</span>" 
+                 data-sq="<span>PRINT</span><span class='bullet'>•</span><span>FOTO</span><span class='bullet'>•</span><span>INCIZIME</span><span class='bullet'>•</span><span>POSTERA</span><span class='bullet'>•</span><span>SHTYPË</span><span class='bullet'>•</span><span>PRINT</span><span class='bullet'>•</span><span>FOTO</span><span class='bullet'>•</span><span>INCIZIME</span><span class='bullet'>•</span><span>POSTERA</span><span class='bullet'>•</span><span>SHTYPË</span><span class='bullet'>•</span>">
+                <span>PRINT</span><span class="bullet">•</span>
+                <span>PHOTOS</span><span class="bullet">•</span>
+                <span>RECORDINGS</span><span class="bullet">•</span>
+                <span>POSTERS</span><span class="bullet">•</span>
+                <span>PRINTING</span><span class="bullet">•</span>
+                <span>PRINT</span><span class="bullet">•</span>
+                <span>PHOTOS</span><span class="bullet">•</span>
+                <span>RECORDINGS</span><span class="bullet">•</span>
+                <span>POSTERS</span><span class="bullet">•</span>
+                <span>PRINTING</span><span class="bullet">•</span>
+            </div>
+            <div class="ticker-content" 
+                 aria-hidden="true" 
+                 data-en="<span>PRINT</span><span class='bullet'>•</span><span>PHOTOS</span><span class='bullet'>•</span><span>RECORDINGS</span><span class='bullet'>•</span><span>POSTERS</span><span class='bullet'>•</span><span>PRINTING</span><span class='bullet'>•</span><span>PRINT</span><span class='bullet'>•</span><span>PHOTOS</span><span class='bullet'>•</span><span>RECORDINGS</span><span class='bullet'>•</span><span>POSTERS</span><span class='bullet'>•</span><span>PRINTING</span><span class='bullet'>•</span>" 
+                 data-sq="<span>PRINT</span><span class='bullet'>•</span><span>FOTO</span><span class='bullet'>•</span><span>INCIZIME</span><span class='bullet'>•</span><span>POSTERA</span><span class='bullet'>•</span><span>SHTYPË</span><span class='bullet'>•</span><span>PRINT</span><span class='bullet'>•</span><span>FOTO</span><span class='bullet'>•</span><span>INCIZIME</span><span class='bullet'>•</span><span>POSTERA</span><span class='bullet'>•</span><span>SHTYPË</span><span class='bullet'>•</span>">
+                <span>PRINT</span><span class="bullet">•</span>
+                <span>PHOTOS</span><span class="bullet">•</span>
+                <span>RECORDINGS</span><span class="bullet">•</span>
+                <span>POSTERS</span><span class="bullet">•</span>
+                <span>PRINTING</span><span class="bullet">•</span>
+                <span>PRINT</span><span class="bullet">•</span>
+                <span>PHOTOS</span><span class="bullet">•</span>
+                <span>RECORDINGS</span><span class="bullet">•</span>
+                <span>POSTERS</span><span class="bullet">•</span>
+                <span>PRINTING</span><span class="bullet">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. WHAT WE OFFER -->
+    <section class="what-we-offer" id="offer">
+        <div class="container">
+            <div class="section-header" data-reveal>
+                <h2 data-en="What We &lt;span&gt;Offer&lt;/span&gt;" data-sq="Çfarë &lt;span&gt;Ofrojmë&lt;/span&gt;">What We <span>Offer</span></h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=600&auto=format&fit=crop" alt="Printed T-shirts">
+                    </div>
+                    <div class="service-info">
+                        <h3 data-en="Custom Apparel" data-sq="Veshje me Porosi">Custom Apparel</h3>
+                        <p data-en="Branded T-shirts, hoodies, and workwear customized for your business or personal style." data-sq="Bluza, duks, dhe veshje pune me logon tuaj për biznesin apo stilin tuaj personal.">Branded T-shirts, hoodies, and workwear customized for your business or personal style.</p>
+                    </div>
+                </div>
+
+                <div class="service-card" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?q=80&w=600&auto=format&fit=crop" alt="Printed Mugs">
+                    </div>
+                    <div class="service-info">
+                        <h3 data-en="Personalized Mugs" data-sq="Fota të Personalizuara">Personalized Mugs</h3>
+                        <p data-en="High-quality printed ceramic mugs. Perfect for corporate gifts or memorable keepsakes." data-sq="Fota qeramike me shtypje cilësore. Ideale për dhurata biznesi apo kujtime të veçanta.">High-quality printed ceramic mugs. Perfect for corporate gifts or memorable keepsakes.</p>
+                    </div>
+                </div>
+
+                <div class="service-card" data-reveal>
+                    <div class="service-img">
+                        <img src="https://i.pinimg.com/736x/8d/4a/f1/8d4af185a82ff570514cbc0905c790a7.jpg" alt="Wedding Photography and Videography">
+                    </div>
+                    <div class="service-info">
+                        <h3 data-en="Wedding Photo & Video" data-sq="Foto & Video për Dasma">Wedding Photo & Video</h3>
+                        <p data-en="Professional wedding photo and video coverage capturing your most precious life moments." data-sq="Shërbime profesionale foto dhe video për dasma duke përjetësuar çdo moment tuajin me rëndësi.">Professional wedding photo and video coverage capturing your most precious life moments.</p>
+                    </div>
+                </div>
+
+                <div class="service-card" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?q=80&w=600&auto=format&fit=crop" alt="Posters & Banners">
+                    </div>
+                    <div class="service-info">
+                        <h3 data-en="Posters & Banners" data-sq="Postera & Banderola">Posters & Banners</h3>
+                        <p data-en="Large format printing with vibrant, durable colors and sharp resolution." data-sq="Shtypje e formatit të madh me ngjyra të gjalla, të qëndrueshme dhe rezolucion të lartë.">Large format printing with vibrant, durable colors and sharp resolution.</p>
+                    </div>
+                </div>
+
+                <div class="service-card" data-reveal>
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1594913211516-733c7c251430?q=80&w=600&auto=format&fit=crop" alt="Specialty Gifts">
+                    </div>
+                    <div class="service-info">
+                        <h3 data-en="Unique Gift Printing" data-sq="Dhurata të Veçanta">Unique Gift Printing</h3>
+                        <p data-en="Turn your concepts into custom printed gifts for loved ones and special occasions." data-sq="Ktheni idetë tuaja në dhurata me shtypje me porosi për më të dashurit tuaj.">Turn your concepts into custom printed gifts for loved ones and special occasions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEDICATED PHOTOGRAPHY & VIDEO SHOWCASE -->
+            <div class="photo-video-showcase" id="photo-video-service" data-reveal>
+                <div class="photo-video-header">
+                    <h3 data-en="Photography &amp; &lt;span&gt;Video&lt;/span&gt;" data-sq="Fotografi &amp; &lt;span&gt;Video&lt;/span&gt;">
+                        Photography &amp; <span>Video</span>
+                    </h3>
+                    <p data-en="Studio Dino Creative provides professional photography and video coverage for life's most cherished occasions and creative concepts. We focus on authentic storytelling, video recording, and capturing important moments with visual clarity."
+                       data-sq="Studio Dino Creative ofron mbulim profesional me fotografi dhe video për ngjarjet më të rëndësishme të jetës suaj dhe koncepte kreative. Ne fokusohemi në tregimin autentik vizual, incizime dhe kapjen e momenteve kyçe.">
+                        Studio Dino Creative provides professional photography and video coverage for life's most cherished occasions and creative concepts. We focus on authentic storytelling, video recording, and capturing important moments with visual clarity.
+                    </p>
+                    <div class="photo-events-tags">
+                        <span class="photo-tag" data-en="Weddings" data-sq="Dasma">Weddings</span>
+                        <span class="photo-tag" data-en="Engagements" data-sq="Fejesa">Engagements</span>
+                        <span class="photo-tag" data-en="Important Celebrations" data-sq="Cilësi e Festave">Important Celebrations</span>
+                        <span class="photo-tag" data-en="Private Events" data-sq="Ngjarje Private">Private Events</span>
+                        <span class="photo-tag" data-en="Family Events" data-sq="Ngjarje Familjare">Family Events</span>
+                        <span class="photo-tag" data-en="Special Occasions" data-sq="Raste të Veçanta">Special Occasions</span>
+                        <span class="photo-tag" data-en="Professional Photoshoots" data-sq="Sete Profesionale">Professional Photoshoots</span>
+                        <span class="photo-tag" data-en="Couple Photoshoots" data-sq="Sete Çiftesh">Couple Photoshoots</span>
+                        <span class="photo-tag" data-en="Individual Portraits" data-sq="Portrete Individuale">Individual Portraits</span>
+                        <span class="photo-tag" data-en="Creative Photosessions" data-sq="Sete Kreative">Creative Photosessions</span>
+                    </div>
+                </div>
+
+                <div class="editorial-gallery" id="editorialGallery">
+                    <div class="editorial-item item-tall" data-photo-reveal data-index="0" data-cat="WEDDING">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=900&auto=format&fit=crop" alt="Wedding Photography" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-camera"></i> WEDDING</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-small-1" data-photo-reveal data-index="1" data-cat="PHOTOSHOOT">
+                        <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop" alt="Couple Photoshoot" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-heart"></i> PHOTOSHOOT</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-small-2" data-photo-reveal data-index="2" data-cat="CELEBRATION">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=600&auto=format&fit=crop" alt="Engagement Moment" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-gem"></i> CELEBRATION</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-wide" data-photo-reveal data-index="3" data-cat="EVENT">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop" alt="Event Photography" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-champagne-glasses"></i> EVENT</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-medium-1" data-photo-reveal data-index="4" data-cat="PORTRAIT">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop" alt="Individual Portrait" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-user"></i> PORTRAIT</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-medium-2" data-photo-reveal data-index="5" data-cat="PHOTOSHOOT">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600&auto=format&fit=crop" alt="Outdoor Creative Photosession" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-sun"></i> PHOTOSHOOT</span>
+                        </div>
+                    </div>
+
+                    <div class="editorial-item item-medium-3" data-photo-reveal data-index="6" data-cat="EQUIPMENT">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=600&auto=format&fit=crop" alt="Professional Camera Equipment" class="editorial-img">
+                        <div class="editorial-overlay">
+                            <span class="editorial-category"><i class="fa-solid fa-sliders"></i> EQUIPMENT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-tech-note">
+                    <div class="photo-tech-icon"><i class="fa-solid fa-camera-retro"></i></div>
+                    <div class="photo-tech-text">
+                        <strong data-en="Professional equipment. Every detail captured." data-sq="Pajisje profesionale. Çdo detaj i kapur.">Professional equipment. Every detail captured.</strong>
+                        <p data-en="From important celebrations and unforgettable moments to carefully planned photosessions, we use professional camera equipment and modern photography technology to capture every detail with clarity and character."
+                           data-sq="Nga festat e rëndësishme dhe momentet e paharrueshme deri te setet e planifikuara me kujdes, ne përdorim pajisje profesionale fotokamerash dhe teknologji bashkëkohore për të përjetësuar çdo detaj.">
+                            From important celebrations and unforgettable moments to carefully planned photosessions, we use professional camera equipment and modern photography technology to capture every detail with clarity and character.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULLSCREEN PHOTOGRAPHY LIGHTBOX -->
+    <div class="photo-lightbox" id="photoLightbox">
+        <button class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Close Lightbox">✕</button>
+        <button class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Previous Image">‹</button>
+        <button class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Next Image">›</button>
+        <div class="lightbox-counter" id="lightboxCounter">1 / 7</div>
+        <div class="lightbox-content">
+            <img src="" alt="Studio Dino Creative Photography" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption">WEDDING</div>
+        </div>
+    </div>
+
+    <!-- 3. OUR WORK (BACKGROUND & SLIDER) -->
+    <section class="our-work" id="work">
+        <div class="container" data-reveal>
+            <div class="section-header">
+                <h2 data-en="Our &lt;span&gt;Work&lt;/span&gt;" data-sq="Puna &lt;span&gt;Jonë&lt;/span&gt;">Our <span>Work</span></h2>
+            </div>
+            
+            <div class="work-slider-container" id="workSlider">
+                <div class="slider-viewport" id="sliderViewport">
+                    <div class="slide active">
+                        <img class="slide-img" src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=2000&auto=format&fit=crop" alt="Custom T-Shirt Printing">
+                        <div class="slide-caption">
+                            <h3 data-en="Custom Apparel Prints" data-sq="Shtypje Veshjesh me Porosi">Custom Apparel Prints</h3>
+                            <p data-en="Vibrant colors on high-quality fabrics for events and corporate branding." data-sq="Ngjyra të gjalla në tekstile me cilësi të lartë për ngjarje dhe brendim kompanish.">Vibrant colors on high-quality fabrics for events and corporate branding.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img class="slide-img" data-src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?q=80&w=2000&auto=format&fit=crop" alt="Custom Mug Prints">
+                        <div class="slide-caption">
+                            <h3 data-en="Personalized Mug Creations" data-sq="Krijime Fotash të Personalizuara">Personalized Mug Creations</h3>
+                            <p data-en="Durable ceramic prints designed for gifts and company merchandise." data-sq="Printime të qëndrueshme në qeramikë për dhurata dhe produkte kompanie.">Durable ceramic prints designed for gifts and company merchandise.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img class="slide-img" data-src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?q=80&w=2000&auto=format&fit=crop" alt="Large Format Poster Printing">
+                        <div class="slide-caption">
+                            <h3 data-en="High-Resolution Posters" data-sq="Postera me Rezolucion të Lartë">High-Resolution Posters</h3>
+                            <p data-en="Crisp, large-format printing for promotional displays and art pieces." data-sq="Shtypje e formatit të madh e qartë për reklama dhe punime artistike.">Crisp, large-format printing for promotional displays and art pieces.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img class="slide-img" data-src="https://images.unsplash.com/photo-1594913211516-733c7c251430?q=80&w=2000&auto=format&fit=crop" alt="Personalized Gifts">
+                        <div class="slide-caption">
+                            <h3 data-en="Unique Gift Products" data-sq="Produkte Dhuratë të Veçanta">Unique Gift Products</h3>
+                            <p data-en="Turning custom visual concepts into tangible, memorable gifts." data-sq="Kthimi i koncepteve vizuale në dhurata reale dhe të paharrueshme.">Turning custom visual concepts into tangible, memorable gifts.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img class="slide-img" data-src="https://images.unsplash.com/photo-1562619425-c307bb83bc42?q=80&w=2000&auto=format&fit=crop" alt="Precision Print Technology">
+                        <div class="slide-caption">
+                            <h3 data-en="Modern Production Tech" data-sq="Teknologji Moderne Prodhimi">Modern Production Tech</h3>
+                            <p data-en="Using state-of-the-art machinery to guarantee precision in every detail." data-sq="Përdorim i makinerive më moderne për precizion në çdo detaj.">Using state-of-the-art machinery to guarantee precision in every detail.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn prev" id="prevBtn" aria-label="Previous Slide">←</button>
+                <button class="slider-btn next" id="nextBtn" aria-label="Next Slide">→</button>
+                <div class="slider-pagination" id="sliderPagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY DINO CREATIVE (EXACT SPECIFIED IMAGES, ORDER & ANIMATIONS) -->
+    <section class="why-dino-creative" id="why-dino">
+        <div class="container">
+            <!-- Section Intro Header -->
+            <div class="why-dino-header" data-reveal>
+                <span class="why-dino-badge" data-en="WHY DINO CREATIVE" data-sq="PSE DINO CREATIVE">WHY DINO CREATIVE</span>
+                <h2 data-en="Quality in Every Detail." data-sq="Cilësi në Çdo Detaj.">Quality in Every Detail.</h2>
+                <p data-en="Professional equipment, custom creativity and efficient production — built around quality from start to finish." 
+                   data-sq="Pajisje profesionale, kreativitet unik dhe prodhim efikas — të ndërtuara rreth cilësisë nga fillimi në fund.">
+                   Professional equipment, custom creativity and efficient production — built around quality from start to finish.
+                </p>
+            </div>
+
+            <!-- Feature 01: Super Quality -->
+            <div class="editorial-feature-row">
+                <div class="editorial-media" data-cinematic-reveal="left">
+                    <div class="editorial-img-container">
+                        <img src="https://i.pinimg.com/736x/7e/17/d0/7e17d0bedfd53cdebde0c239bbfbbd4b.jpg" alt="Super Quality Printing">
+                    </div>
+                </div>
+                <div class="editorial-content" data-stagger-group>
+                    <div class="editorial-num" data-stagger-item>01</div>
+                    <h3 data-stagger-item data-en="Super Quality" data-sq="Cilësi e Shkëlqyer">Super Quality</h3>
+                    <p data-stagger-item data-en="We work with modern equipment and high-grade materials to deliver outstanding, razor-sharp prints every time." 
+                       data-sq="Punojmë me pajisje moderne dhe materiale të cilësisë më të lartë për rezultate perfekte dhe tepër të qarta çdo herë.">
+                       We work with modern equipment and high-grade materials to deliver outstanding, razor-sharp prints every time.
+                    </p>
+                    <div class="editorial-tag" data-stagger-item data-en="🔍 High Precision RGB/CMYK" data-sq="🔍 Precizion i Lartë me Ngjyra">🔍 High Precision RGB/CMYK</div>
+                </div>
+            </div>
+
+            <!-- Feature 02: Custom Design -->
+            <div class="editorial-feature-row reverse">
+                <div class="editorial-media" data-cinematic-reveal="right">
+                    <div class="editorial-img-container">
+                        <img src="https://printify.com/wp-content/uploads/2026/03/688c5bdea91db6d1610f6ca2.png" alt="Custom Design">
+                    </div>
+                </div>
+                <div class="editorial-content" data-stagger-group>
+                    <div class="editorial-num" data-stagger-item>02</div>
+                    <h3 data-stagger-item data-en="Custom Design" data-sq="Dizajne me Porosi">Custom Design</h3>
+                    <p data-stagger-item data-en="From personalized gifts to custom fashion lines, we craft unique visual styles that bring your vision to life." 
+                       data-sq="Nga dhuratat e personalizuara deri te linjat e veshjeve, ne krijojmë dizajne unike sipas dëshirës dhe nevojave tuaja.">
+                       From personalized gifts to custom fashion lines, we craft unique visual styles that bring your vision to life.
+                    </p>
+                    <div class="editorial-tag" data-stagger-item data-en="🎨 Vector & Raster Prep" data-sq="🎨 Përgatitje Profesionale Grafike">🎨 Vector & Raster Prep</div>
+                </div>
+            </div>
+
+            <!-- Feature 03: Fast Turnaround -->
+            <div class="editorial-feature-row">
+                <div class="editorial-media" data-cinematic-reveal="left">
+                    <div class="editorial-img-container">
+                        <img src="https://i.pinimg.com/1200x/14/6d/7d/146d7d182747cd23186f73c9c02ed4b9.jpg" alt="Fast Turnaround">
+                    </div>
+                </div>
+                <div class="editorial-content" data-stagger-group>
+                    <div class="editorial-num" data-stagger-item>03</div>
+                    <h3 data-stagger-item data-en="Fast Turnaround" data-sq="Përpunim i Shpejtë">Fast Turnaround</h3>
+                    <p data-stagger-item data-en="Reliable, rapid print processing along with dedicated personal assistance across Gostivar and nearby areas." 
+                       data-sq="Përpunim ultra i shpejtë dhe i besueshëm i printimeve bashkë me mbështetje direkte lokale në Gostivar e rrethinë.">
+                       Reliable, rapid print processing along with dedicated personal assistance across Gostivar and nearby areas.
+                    </p>
+                    <div class="editorial-tag" data-stagger-item data-en="⚡ Express Local Delivery" data-sq="⚡ Dërgim i Shpejtë në Gostivar">⚡ Express Local Delivery</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ONLINE ORDER FORM SECTION -->
+    <section class="online-order" id="order">
+        <div class="container" data-reveal>
+            <div class="section-header">
+                <h2 data-en="Online &lt;span&gt;Order&lt;/span&gt;" data-sq="Porosit &lt;span&gt;Online&lt;/span&gt;">Online <span>Order</span></h2>
+            </div>
+            
+            <div class="order-form-container">
+                <form id="printOrderForm" action="https://formsubmit.co/shabanimevaip1@gmail.com" method="POST" enctype="multipart/form-data">
+                    <input type="hidden" name="_subject" value="New Order / Photography Request - Studio Dino Creative">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName" data-en="First Name *" data-sq="Emri *">First Name *</label>
+                            <input type="text" id="firstName" name="First Name" class="form-control" placeholder="John" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName" data-en="Surname *" data-sq="Mbiemri *">Surname *</label>
+                            <input type="text" id="lastName" name="Surname" class="form-control" placeholder="Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-en="Email Address *" data-sq="Adresa e Email-it *">Email Address *</label>
+                            <input type="email" id="email" name="Email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" data-en="Phone Number *" data-sq="Numri i Telefonit *">Phone Number *</label>
+                            <input type="tel" id="phone" name="Phone" class="form-control" placeholder="+389 70 000 000" required>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="serviceType" data-en="Type of Service Required" data-sq="Lloji i Shërbimit i Kërkuar">Type of Service Required</label>
+                            <select id="serviceType" name="Service Requested" class="form-control">
+                                <option value="Photography & Video Coverage" data-en="Photography & Video Coverage" data-sq="Fotografi & Incizime Video">Photography & Video Coverage</option>
+                                <option value="Custom Apparel / T-Shirt" data-en="Custom Apparel / T-Shirt" data-sq="Veshje me Porosi / Bluza">Custom Apparel / T-Shirt</option>
+                                <option value="Personalized Mugs" data-en="Personalized Mugs" data-sq="Fota të Personalizuara">Personalized Mugs</option>
+                                <option value="Wedding Photo & Video" data-en="Wedding Photo & Video" data-sq="Foto & Video për Dasma">Wedding Photo & Video</option>
+                                <option value="Posters & Banners" data-en="Posters & Banners" data-sq="Postera & Banderola">Posters & Banners</option>
+                                <option value="Custom Gift Printing" data-en="Custom Gift Printing" data-sq="Shtypje Dhuratash të Veçanta">Custom Gift Printing</option>
+                                <option value="Other Request" data-en="Other Request" data-sq="Kërkesë Tjetër">Other Request</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="message" data-en="Order / Event Details & Instructions" data-sq="Detajet e Porosisë / Ngjarjes & Udhëzimet">Order / Event Details & Instructions</label>
+                            <textarea id="message" name="Order Instructions" class="form-control" placeholder="Describe event date, location, quantities, sizes, or special request details..."></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label data-en="Upload Artwork / Design Documents (Optional - Multiple Files Allowed)" data-sq="Ngarkoni Dizajnin / Dokumentet (Opsionale - Lejohen Shumë Skedarë)">Upload Artwork / Design Documents (Optional - Multiple Files Allowed)</label>
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="documentUpload" name="attachment" accept="image/*,.pdf,.doc,.docx,.psd,.ai" multiple>
+                                <div class="file-label-text" id="fileLabel" data-en="📁 Drag & drop or &lt;span&gt;browse files&lt;/span&gt; to attach art/documents&lt;br&gt;&lt;small style='color: var(--text-muted); font-size:0.75rem;'&gt;Supports PNG, JPG, PDF, DOC, PSD, AI (Select multiple files with Ctrl / Shift)&lt;/small&gt;" data-sq="📁 Tërhiqni & lëshoni ose &lt;span&gt;shfletoni skedarët&lt;/span&gt; për t'i bashkëngjitur&lt;br&gt;&lt;small style='color: var(--text-muted); font-size:0.75rem;'&gt;Mbron PNG, JPG, PDF, DOC, PSD, AI (Zgjidhni shumë skedarë me Ctrl / Shift)&lt;/small&gt;">
+                                    📁 Drag & drop or <span>browse files</span> to attach art/documents<br>
+                                    <small style="color: var(--text-muted); font-size:0.75rem;">Supports PNG, JPG, PDF, DOC, PSD, AI (Select multiple files with Ctrl / Shift)</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 15px;" data-en="&lt;i class='fa-solid fa-paper-plane'&gt;&lt;/i&gt; Send Request Details" data-sq="&lt;i class='fa-solid fa-paper-plane'&gt;&lt;/i&gt; Dërgo Detajet e Kërkesës"><i class="fa-solid fa-paper-plane"></i> Send Request Details</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. GET IN TOUCH & FIND US -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-details" data-reveal>
+                    <h2 data-en="Get In Touch & Find Us" data-sq="Na Kontaktoni & Na Gjeni">Get In Touch & Find Us</h2>
+                    <p data-en="Have a custom design ready or need consultation on your project? Stop by Dino Creative Studio or drop us a line." data-sq="Keni një dizajn gati apo keni nevojë për konsultim? Vizitoni Dino Creative Studio ose na kontaktoni.">Have a custom design ready or need consultation on your project? Stop by Dino Creative Studio or drop us a line.</p>
+                    <ul class="info-list">
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <strong data-en="Call Us Directly" data-sq="Na Telefononi Direkt">Call Us Directly</strong><br>
+                                <span style="color:#6b7280;">+389 70 920 086</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <strong data-en="Direct Email" data-sq="Email-i Direkt">Direct Email</strong><br>
+                                <span style="color:#6b7280;">shabanimevaip1@gmail.com</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <strong data-en="Location" data-sq="Lokacioni">Location</strong><br>
+                                <span style="color:#6b7280;">R1206, Gradec 1220, Gostivar, North Macedonia</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="contact-action-btns">
+                        <a href="tel:+38970920086" class="btn" data-en="&lt;i class='fa-solid fa-phone'&gt;&lt;/i&gt; Call Us" data-sq="&lt;i class='fa-solid fa-phone'&gt;&lt;/i&gt; Na Telefononi"><i class="fa-solid fa-phone"></i> Call Us</a>
+                        <a href="mailto:shabanimevaip1@gmail.com" class="btn btn-outline" data-en="&lt;i class='fa-solid fa-envelope'&gt;&lt;/i&gt; Email Us" data-sq="&lt;i class='fa-solid fa-envelope'&gt;&lt;/i&gt; Na Dërgoni Email"><i class="fa-solid fa-envelope"></i> Email Us</a>
+                    </div>
+                </div>
+
+                <div class="map-container" data-reveal>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.69629933296!2d20.9062341!3d41.899388099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1353fd99357bbbd9%3A0xe2e679e12dc5e763!2sDino%20Creative%20studio!5e0!3m2!1sen!2smk!4v1784936313972!5m2!1sen!2smk" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPANDED PREMIUM FOOTER (LOGO PRESERVED HERE) -->
+    <footer id="mainFooter">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Signature Column -->
+                <div class="footer-brand" data-footer-item>
+                    <img src="logo.png" alt="Studio Dino Creative Logo" class="footer-logo">
+                    <p data-en="Creative printing, professional photography and visual solutions crafted with quality and attention to detail." 
+                       data-sq="Shtypje kreative, fotografi profesionale dhe zgjidhje vizuale të realizuara me cilësi dhe vëmendje ndaj detajeve.">
+                       Creative printing, professional photography and visual solutions crafted with quality and attention to detail.
+                    </p>
+                </div>
+
+                <!-- Footer Quick Navigation Column -->
+                <div class="footer-col" data-footer-item>
+                    <h4 data-en="Navigation" data-sq="Navigimi">Navigation</h4>
+                    <div class="footer-links">
+                        <a href="#hero" data-en="Home" data-sq="Ballina">Home</a>
+                        <a href="#studio-view" data-en="Explore Our Studio" data-sq="Eksploroni Studion">Explore Our Studio</a>
+                        <a href="#offer" data-en="What We Offer" data-sq="Çfarë Ofrojmë">What We Offer</a>
+                        <a href="#work" data-en="Our Work" data-sq="Puna Jonë">Our Work</a>
+                        <a href="#why-dino" data-en="Why Dino Creative" data-sq="Pse Dino Creative">Why Dino Creative</a>
+                        <a href="#order" data-en="Online Order" data-sq="Porosit Online">Online Order</a>
+                        <a href="#contact" data-en="Contact" data-sq="Kontakti">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Footer Services Column -->
+                <div class="footer-col" data-footer-item>
+                    <h4 data-en="Services" data-sq="Shërbimet">Services</h4>
+                    <div class="footer-links">
+                        <a href="#offer" data-en="Custom Apparel" data-sq="Veshje me Porosi">Custom Apparel</a>
+                        <a href="#offer" data-en="Personalized Mugs" data-sq="Fota të Personalizuara">Personalized Mugs</a>
+                        <a href="#photo-video-service" data-en="Wedding Photo & Video" data-sq="Foto & Video për Dasma">Wedding Photo & Video</a>
+                        <a href="#offer" data-en="Posters & Banners" data-sq="Postera & Banderola">Posters & Banners</a>
+                        <a href="#offer" data-en="Unique Gift Printing" data-sq="Dhurata të Veçanta">Unique Gift Printing</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Studio Dino Creative. All Rights Reserved.</p>
+                <p data-en="Gostivar, Vrapčište & Gradec" data-sq="Gostivar, Vrapçisht & Gradec">Gostivar, Vrapčište & Gradec</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* --- 1. MINIMAL LANGUAGE SWITCHER LOGIC --- */
+            let currentLang = 'en';
+            const btnLangEN = document.getElementById('btnLangEN');
+            const btnLangAL = document.getElementById('btnLangAL');
+
+            function updateLanguage(lang) {
+                currentLang = lang;
+                if (lang === 'en') {
+                    btnLangEN.classList.add('active');
+                    btnLangAL.classList.remove('active');
+                } else {
+                    btnLangAL.classList.add('active');
+                    btnLangEN.classList.remove('active');
+                }
+
+                document.querySelectorAll('[data-en]').forEach(el => {
+                    const text = el.getAttribute(`data-${lang === 'en' ? 'en' : 'sq'}`);
+                    if (text) {
+                        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                            el.placeholder = text;
+                        } else {
+                            el.innerHTML = text;
+                        }
+                    }
+                });
+            }
+
+            btnLangEN.addEventListener('click', () => updateLanguage('en'));
+            btnLangAL.addEventListener('click', () => updateLanguage('sq'));
+
+            /* --- 2. MOBILE MENU TOGGLE --- */
+            const mobileMenu = document.getElementById('mobileMenu');
+            const navLinks = document.getElementById('navLinks');
+
+            mobileMenu.addEventListener('click', () => {
+                navLinks.classList.toggle('mobile-open');
+                mobileMenu.textContent = navLinks.classList.contains('mobile-open') ? '✕' : '☰';
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('mobile-open');
+                    mobileMenu.textContent = '☰';
+                });
+            });
+
+            /* --- 3. HEADER SCROLL SHADOW & BLUR --- */
+            const header = document.getElementById('mainHeader');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            /* --- 4. STUDIO AUTOMATIC CROSSFADE SLIDER --- */
+            const studioSlides = document.querySelectorAll('.studio-slide-img');
+            let studioIndex = 0;
+            if (studioSlides.length > 1) {
+                setInterval(() => {
+                    studioSlides[studioIndex].classList.remove('active');
+                    studioIndex = (studioIndex + 1) % studioSlides.length;
+                    studioSlides[studioIndex].classList.add('active');
+                }, 4500);
+            }
+
+            /* --- 5. OUR WORK PORTFOLIO SLIDER --- */
+            const slides = document.querySelectorAll('#workSlider .slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const pagination = document.getElementById('sliderPagination');
+            let currentSlide = 0;
+            let slideInterval;
+
+            slides.forEach((_, idx) => {
+                const dot = document.createElement('button');
+                dot.classList.add('dot');
+                if (idx === 0) dot.classList.add('active');
+                dot.setAttribute('aria-label', `Slide ${idx + 1}`);
+                dot.addEventListener('click', () => goToSlide(idx));
+                pagination.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll('.dot');
+
+            function goToSlide(index) {
+                slides[currentSlide].classList.remove('active');
+                dots[currentSlide].classList.remove('active');
+                currentSlide = (index + slides.length) % slides.length;
+                
+                // Lazy-load higher res image on demand
+                const img = slides[currentSlide].querySelector('.slide-img');
+                if (img && img.dataset.src) {
+                    img.src = img.dataset.src;
+                    delete img.dataset.src;
+                }
+
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+
+            function startAutoplay() {
+                slideInterval = setInterval(() => goToSlide(currentSlide + 1), 5000);
+            }
+
+            function stopAutoplay() {
+                clearInterval(slideInterval);
+            }
+
+            if (slides.length > 0) {
+                prevBtn.addEventListener('click', () => { goToSlide(currentSlide - 1); stopAutoplay(); startAutoplay(); });
+                nextBtn.addEventListener('click', () => { goToSlide(currentSlide + 1); stopAutoplay(); startAutoplay(); });
+
+                const sliderWrapper = document.getElementById('workSlider');
+                sliderWrapper.addEventListener('mouseenter', stopAutoplay);
+                sliderWrapper.addEventListener('mouseleave', startAutoplay);
+
+                startAutoplay();
+            }
+
+            /* --- 6. SCROLL REVEALS & PARALLAX/MASK ANIMATIONS --- */
+            const observerOptions = { threshold: 0.15, rootMargin: "0px 0px -50px 0px" };
+
+            const generalObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('[data-reveal], [data-photo-reveal], [data-cinematic-reveal], [data-stagger-group], footer').forEach(el => {
+                generalObserver.observe(el);
+            });
+
+            /* Scroll-Linked Subtle Parallax for Why Dino Creative Images (Desktop) */
+            if (window.innerWidth > 768) {
+                window.addEventListener('scroll', () => {
+                    document.querySelectorAll('.why-dino-creative .editorial-feature-row').forEach(row => {
+                        const mediaImg = row.querySelector('.editorial-img-container img');
+                        const rect = row.getBoundingClientRect();
+                        if (rect.top < window.innerHeight && rect.bottom > 0) {
+                            const speed = 0.04;
+                            const yPos = (rect.top - window.innerHeight / 2) * speed;
+                            mediaImg.style.transform = `scale(1.07) translateY(${yPos}px)`;
+                        }
+                    });
+                });
+            }
+
+            /* --- 7. PHOTOGRAPHY LIGHTBOX GALLERY --- */
+            const lightbox = document.getElementById('photoLightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const lightboxCounter = document.getElementById('lightboxCounter');
+            const lightboxClose = document.getElementById('lightboxClose');
+            const lightboxPrev = document.getElementById('lightboxPrev');
+            const lightboxNext = document.getElementById('lightboxNext');
+            const photoItems = document.querySelectorAll('.editorial-item');
+            
+            let lightboxIndex = 0;
+
+            function openLightbox(index) {
+                lightboxIndex = index;
+                const item = photoItems[index];
+                const img = item.querySelector('.editorial-img');
+                const cat = item.getAttribute('data-cat') || 'PHOTOGRAPHY';
+
+                lightboxImg.src = img.src;
+                lightboxCaption.textContent = cat;
+                lightboxCounter.textContent = `${index + 1} / ${photoItems.length}`;
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            photoItems.forEach((item, idx) => {
+                item.addEventListener('click', () => openLightbox(idx));
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxPrev.addEventListener('click', () => {
+                lightboxIndex = (lightboxIndex - 1 + photoItems.length) % photoItems.length;
+                openLightbox(lightboxIndex);
+            });
+            lightboxNext.addEventListener('click', () => {
+                lightboxIndex = (lightboxIndex + 1) % photoItems.length;
+                openLightbox(lightboxIndex);
+            });
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('active')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') lightboxPrev.click();
+                if (e.key === 'ArrowRight') lightboxNext.click();
+            });
+
+            /* --- 8. FILE INPUT UPLOAD FEEDBACK --- */
+            const fileInput = document.getElementById('documentUpload');
+            const fileLabel = document.getElementById('fileLabel');
+
+            if (fileInput && fileLabel) {
+                fileInput.addEventListener('change', (e) => {
+                    const files = e.target.files;
+                    if (files.length > 0) {
+                        const names = Array.from(files).map(f => f.name).join(', ');
+                        fileLabel.innerHTML = `✅ <strong>${files.length} File(s) Selected:</strong><br><span style="color:var(--accent-light-blue); font-size:0.85rem;">${names}</span>`;
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
